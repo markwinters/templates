@@ -1,6 +1,6 @@
 # templates
 
-380 websitetemplates in één huisstijl.
+390 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -390,3 +390,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 378 | [IJssel Belcirkel](templates/378-ijssel-belcirkel.html) | Sociaal | een belcirkel voor ouderen |
 | 379 | [Blauwvinger Portfolio](templates/379-blauwvinger-portfolio.html) | Media | een fotoportfolio |
 | 380 | [Hanze Donor](templates/380-hanze-donor.html) | Overig | een bloeddonor-app |
+| 381 | [Peperbus Deurbel](templates/381-peperbus-deurbel.html) | Video | een deurbelcamera-app |
+| 382 | [IJssel Speeltuinen](templates/382-ijssel-speeltuinen.html) | Zoeken | een speeltuinzoeker |
+| 383 | [Sassen Band](templates/383-sassen-band.html) | Muziek | een setlist-app voor bands |
+| 384 | [Thorbecke Spelling](templates/384-thorbecke-spelling.html) | Leren | een spellingsapp |
+| 385 | [Hanze Taken](templates/385-hanze-taken.html) | Ontwikkelaars | een dashboard voor geplande taken |
+| 386 | [Diezer Boerderij](templates/386-diezer-boerderij.html) | Eten | een boerderijwinkel-app |
+| 387 | [Hanze Prikbord](templates/387-hanze-prikbord.html) | Communicatie | een prikbord voor bewoners |
+| 388 | [Sassen Leenpot](templates/388-sassen-leenpot.html) | Financiën | een app voor lenen tussen vrienden |
+| 389 | [IJssel Scouting](templates/389-ijssel-scouting.html) | Vrije tijd | een scouting-app |
+| 390 | [Blauwvinger Bouwplaats](templates/390-blauwvinger-bouwplaats.html) | Werk | een bouwplaats-app |

@@ -3118,5 +3118,85 @@
   "like": "een bouwplaats-app",
   "file": "templates/390-blauwvinger-bouwplaats.html",
   "dark": false
+ },
+ {
+  "n": 391,
+  "name": "Sassen Fietsdepot",
+  "cat": "Overig",
+  "like": "een fietsdepot-app",
+  "file": "templates/391-sassen-fietsdepot.html",
+  "dark": true
+ },
+ {
+  "n": 392,
+  "name": "Blauwvinger Kringloop",
+  "cat": "Shop",
+  "like": "een kringloopwinkel",
+  "file": "templates/392-blauwvinger-kringloop.html",
+  "dark": false
+ },
+ {
+  "n": 393,
+  "name": "Diezer Stylist",
+  "cat": "AI",
+  "like": "een AI-stylist",
+  "file": "templates/393-diezer-stylist.html",
+  "dark": true
+ },
+ {
+  "n": 394,
+  "name": "Hanze Reisdagboek",
+  "cat": "Reizen",
+  "like": "een reisdagboek",
+  "file": "templates/394-hanze-reisdagboek.html",
+  "dark": false
+ },
+ {
+  "n": 395,
+  "name": "IJssel Uitslagen",
+  "cat": "Media",
+  "like": "een verkiezingsuitslagen-site",
+  "file": "templates/395-ijssel-uitslagen.html",
+  "dark": true
+ },
+ {
+  "n": 396,
+  "name": "Thorbecke Huishouden",
+  "cat": "Productiviteit",
+  "like": "een taakverdeling voor huisgenoten",
+  "file": "templates/396-thorbecke-huishouden.html",
+  "dark": false
+ },
+ {
+  "n": 397,
+  "name": "Peperbus Carpool",
+  "cat": "Sociaal",
+  "like": "een carpool-app",
+  "file": "templates/397-peperbus-carpool.html",
+  "dark": true
+ },
+ {
+  "n": 398,
+  "name": "Hanze Regex",
+  "cat": "Ontwikkelaars",
+  "like": "een regex-tester",
+  "file": "templates/398-hanze-regex.html",
+  "dark": false
+ },
+ {
+  "n": 399,
+  "name": "Sassen Cocktails",
+  "cat": "Eten",
+  "like": "een cocktailkaart",
+  "file": "templates/399-sassen-cocktails.html",
+  "dark": true
+ },
+ {
+  "n": 400,
+  "name": "Thorbecke Ziekmelding",
+  "cat": "Werk",
+  "like": "een ziekmeldingsapp",
+  "file": "templates/400-thorbecke-ziekmelding.html",
+  "dark": false
  }
 ]

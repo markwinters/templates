@@ -1,6 +1,6 @@
 # templates
 
-390 websitetemplates in één huisstijl.
+400 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -400,3 +400,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 388 | [Sassen Leenpot](templates/388-sassen-leenpot.html) | Financiën | een app voor lenen tussen vrienden |
 | 389 | [IJssel Scouting](templates/389-ijssel-scouting.html) | Vrije tijd | een scouting-app |
 | 390 | [Blauwvinger Bouwplaats](templates/390-blauwvinger-bouwplaats.html) | Werk | een bouwplaats-app |
+| 391 | [Sassen Fietsdepot](templates/391-sassen-fietsdepot.html) | Overig | een fietsdepot-app |
+| 392 | [Blauwvinger Kringloop](templates/392-blauwvinger-kringloop.html) | Shop | een kringloopwinkel |
+| 393 | [Diezer Stylist](templates/393-diezer-stylist.html) | AI | een AI-stylist |
+| 394 | [Hanze Reisdagboek](templates/394-hanze-reisdagboek.html) | Reizen | een reisdagboek |
+| 395 | [IJssel Uitslagen](templates/395-ijssel-uitslagen.html) | Media | een verkiezingsuitslagen-site |
+| 396 | [Thorbecke Huishouden](templates/396-thorbecke-huishouden.html) | Productiviteit | een taakverdeling voor huisgenoten |
+| 397 | [Peperbus Carpool](templates/397-peperbus-carpool.html) | Sociaal | een carpool-app |
+| 398 | [Hanze Regex](templates/398-hanze-regex.html) | Ontwikkelaars | een regex-tester |
+| 399 | [Sassen Cocktails](templates/399-sassen-cocktails.html) | Eten | een cocktailkaart |
+| 400 | [Thorbecke Ziekmelding](templates/400-thorbecke-ziekmelding.html) | Werk | een ziekmeldingsapp |

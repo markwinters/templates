@@ -1,6 +1,6 @@
 # templates
 
-400 websitetemplates in één huisstijl.
+410 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -410,3 +410,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 398 | [Hanze Regex](templates/398-hanze-regex.html) | Ontwikkelaars | een regex-tester |
 | 399 | [Sassen Cocktails](templates/399-sassen-cocktails.html) | Eten | een cocktailkaart |
 | 400 | [Thorbecke Ziekmelding](templates/400-thorbecke-ziekmelding.html) | Werk | een ziekmeldingsapp |
+| 401 | [Blauwvinger Tandarts](templates/401-blauwvinger-tandarts.html) | Overig | een tandartsapp |
+| 402 | [Peperbus Kerstmarkt](templates/402-peperbus-kerstmarkt.html) | Vrije tijd | een kerstmarkt-plattegrond |
+| 403 | [Hanze Geeft](templates/403-hanze-geeft.html) | Financiën | een donatieplatform |
+| 404 | [Thorbecke Proefjes](templates/404-thorbecke-proefjes.html) | Leren | een adventskalender met proefjes |
+| 405 | [IJssel Huiswerkhulp](templates/405-ijssel-huiswerkhulp.html) | AI | een AI-huiswerkhulp |
+| 406 | [Sassen Muziekbingo](templates/406-sassen-muziekbingo.html) | Muziek | een muziekbingo |
+| 407 | [Peperbus Kerstgroet](templates/407-peperbus-kerstgroet.html) | Communicatie | een app voor videogroeten |
+| 408 | [Diezer Theesalon](templates/408-diezer-theesalon.html) | Eten | een theesalon |
+| 409 | [Sassen Dagboek](templates/409-sassen-dagboek.html) | Productiviteit | een dagboek-app |
+| 410 | [Hanze Geboortelijst](templates/410-hanze-geboortelijst.html) | Shop | een geboortelijst |

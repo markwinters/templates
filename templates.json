@@ -3198,5 +3198,85 @@
   "like": "een ziekmeldingsapp",
   "file": "templates/400-thorbecke-ziekmelding.html",
   "dark": false
+ },
+ {
+  "n": 401,
+  "name": "Blauwvinger Tandarts",
+  "cat": "Overig",
+  "like": "een tandartsapp",
+  "file": "templates/401-blauwvinger-tandarts.html",
+  "dark": true
+ },
+ {
+  "n": 402,
+  "name": "Peperbus Kerstmarkt",
+  "cat": "Vrije tijd",
+  "like": "een kerstmarkt-plattegrond",
+  "file": "templates/402-peperbus-kerstmarkt.html",
+  "dark": false
+ },
+ {
+  "n": 403,
+  "name": "Hanze Geeft",
+  "cat": "Financiën",
+  "like": "een donatieplatform",
+  "file": "templates/403-hanze-geeft.html",
+  "dark": true
+ },
+ {
+  "n": 404,
+  "name": "Thorbecke Proefjes",
+  "cat": "Leren",
+  "like": "een adventskalender met proefjes",
+  "file": "templates/404-thorbecke-proefjes.html",
+  "dark": false
+ },
+ {
+  "n": 405,
+  "name": "IJssel Huiswerkhulp",
+  "cat": "AI",
+  "like": "een AI-huiswerkhulp",
+  "file": "templates/405-ijssel-huiswerkhulp.html",
+  "dark": true
+ },
+ {
+  "n": 406,
+  "name": "Sassen Muziekbingo",
+  "cat": "Muziek",
+  "like": "een muziekbingo",
+  "file": "templates/406-sassen-muziekbingo.html",
+  "dark": false
+ },
+ {
+  "n": 407,
+  "name": "Peperbus Kerstgroet",
+  "cat": "Communicatie",
+  "like": "een app voor videogroeten",
+  "file": "templates/407-peperbus-kerstgroet.html",
+  "dark": true
+ },
+ {
+  "n": 408,
+  "name": "Diezer Theesalon",
+  "cat": "Eten",
+  "like": "een theesalon",
+  "file": "templates/408-diezer-theesalon.html",
+  "dark": false
+ },
+ {
+  "n": 409,
+  "name": "Sassen Dagboek",
+  "cat": "Productiviteit",
+  "like": "een dagboek-app",
+  "file": "templates/409-sassen-dagboek.html",
+  "dark": true
+ },
+ {
+  "n": 410,
+  "name": "Hanze Geboortelijst",
+  "cat": "Shop",
+  "like": "een geboortelijst",
+  "file": "templates/410-hanze-geboortelijst.html",
+  "dark": false
  }
 ]

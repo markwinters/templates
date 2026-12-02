@@ -1,6 +1,6 @@
 # templates
 
-410 websitetemplates in één huisstijl.
+420 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -420,3 +420,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 408 | [Diezer Theesalon](templates/408-diezer-theesalon.html) | Eten | een theesalon |
 | 409 | [Sassen Dagboek](templates/409-sassen-dagboek.html) | Productiviteit | een dagboek-app |
 | 410 | [Hanze Geboortelijst](templates/410-hanze-geboortelijst.html) | Shop | een geboortelijst |
+| 411 | [IJssel Sport TV](templates/411-ijssel-sport-tv.html) | Video | een livestream van amateurvoetbal |
+| 412 | [Thorbecke AED](templates/412-thorbecke-aed.html) | Zoeken | een AED-zoeker |
+| 413 | [Blauwvinger Podium](templates/413-blauwvinger-podium.html) | Muziek | een poppodium-agenda |
+| 414 | [Hanze Tijdlijn](templates/414-hanze-tijdlijn.html) | Leren | een geschiedenis-tijdlijn |
+| 415 | [Hanze Pakketten](templates/415-hanze-pakketten.html) | Ontwikkelaars | een dashboard voor pakketupdates |
+| 416 | [Sassen Snackbar](templates/416-sassen-snackbar.html) | Eten | een bestelzuil voor de snackbar |
+| 417 | [IJssel Kersttafel](templates/417-ijssel-kersttafel.html) | Sociaal | een aanmeldsite voor een kerstdiner |
+| 418 | [Peperbus Ski](templates/418-peperbus-ski.html) | Reizen | een wintersport-app |
+| 419 | [Thorbecke Stages](templates/419-thorbecke-stages.html) | Werk | een stagebank |
+| 420 | [Peperbus Energie](templates/420-peperbus-energie.html) | Financiën | een energievergelijker |

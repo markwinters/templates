@@ -3278,5 +3278,85 @@
   "like": "een geboortelijst",
   "file": "templates/410-hanze-geboortelijst.html",
   "dark": false
+ },
+ {
+  "n": 411,
+  "name": "IJssel Sport TV",
+  "cat": "Video",
+  "like": "een livestream van amateurvoetbal",
+  "file": "templates/411-ijssel-sport-tv.html",
+  "dark": true
+ },
+ {
+  "n": 412,
+  "name": "Thorbecke AED",
+  "cat": "Zoeken",
+  "like": "een AED-zoeker",
+  "file": "templates/412-thorbecke-aed.html",
+  "dark": false
+ },
+ {
+  "n": 413,
+  "name": "Blauwvinger Podium",
+  "cat": "Muziek",
+  "like": "een poppodium-agenda",
+  "file": "templates/413-blauwvinger-podium.html",
+  "dark": true
+ },
+ {
+  "n": 414,
+  "name": "Hanze Tijdlijn",
+  "cat": "Leren",
+  "like": "een geschiedenis-tijdlijn",
+  "file": "templates/414-hanze-tijdlijn.html",
+  "dark": false
+ },
+ {
+  "n": 415,
+  "name": "Hanze Pakketten",
+  "cat": "Ontwikkelaars",
+  "like": "een dashboard voor pakketupdates",
+  "file": "templates/415-hanze-pakketten.html",
+  "dark": true
+ },
+ {
+  "n": 416,
+  "name": "Sassen Snackbar",
+  "cat": "Eten",
+  "like": "een bestelzuil voor de snackbar",
+  "file": "templates/416-sassen-snackbar.html",
+  "dark": false
+ },
+ {
+  "n": 417,
+  "name": "IJssel Kersttafel",
+  "cat": "Sociaal",
+  "like": "een aanmeldsite voor een kerstdiner",
+  "file": "templates/417-ijssel-kersttafel.html",
+  "dark": true
+ },
+ {
+  "n": 418,
+  "name": "Peperbus Ski",
+  "cat": "Reizen",
+  "like": "een wintersport-app",
+  "file": "templates/418-peperbus-ski.html",
+  "dark": false
+ },
+ {
+  "n": 419,
+  "name": "Thorbecke Stages",
+  "cat": "Werk",
+  "like": "een stagebank",
+  "file": "templates/419-thorbecke-stages.html",
+  "dark": true
+ },
+ {
+  "n": 420,
+  "name": "Peperbus Energie",
+  "cat": "Financiën",
+  "like": "een energievergelijker",
+  "file": "templates/420-peperbus-energie.html",
+  "dark": false
  }
 ]

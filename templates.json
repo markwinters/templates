@@ -3358,5 +3358,85 @@
   "like": "een energievergelijker",
   "file": "templates/420-peperbus-energie.html",
   "dark": false
+ },
+ {
+  "n": 421,
+  "name": "Sassen Vermist",
+  "cat": "Overig",
+  "like": "een app voor vermiste huisdieren",
+  "file": "templates/421-sassen-vermist.html",
+  "dark": true
+ },
+ {
+  "n": 422,
+  "name": "Blauwvinger Sneakers",
+  "cat": "Shop",
+  "like": "een sneaker-release-site",
+  "file": "templates/422-blauwvinger-sneakers.html",
+  "dark": false
+ },
+ {
+  "n": 423,
+  "name": "Peperbus Cadeauhulp",
+  "cat": "AI",
+  "like": "een AI-cadeau-adviseur",
+  "file": "templates/423-peperbus-cadeauhulp.html",
+  "dark": true
+ },
+ {
+  "n": 424,
+  "name": "IJssel Camper",
+  "cat": "Reizen",
+  "like": "een camperverhuur",
+  "file": "templates/424-ijssel-camper.html",
+  "dark": false
+ },
+ {
+  "n": 425,
+  "name": "IJssel Jaaroverzicht",
+  "cat": "Media",
+  "like": "een persoonlijk jaaroverzicht",
+  "file": "templates/425-ijssel-jaaroverzicht.html",
+  "dark": true
+ },
+ {
+  "n": 426,
+  "name": "Thorbecke Datumprikker",
+  "cat": "Productiviteit",
+  "like": "een datumprikker",
+  "file": "templates/426-thorbecke-datumprikker.html",
+  "dark": false
+ },
+ {
+  "n": 427,
+  "name": "Hanze Boekenclub",
+  "cat": "Sociaal",
+  "like": "een boekenclub-app",
+  "file": "templates/427-hanze-boekenclub.html",
+  "dark": true
+ },
+ {
+  "n": 428,
+  "name": "Diezer Contrast",
+  "cat": "Ontwikkelaars",
+  "like": "een kleurcontrast-checker",
+  "file": "templates/428-diezer-contrast.html",
+  "dark": false
+ },
+ {
+  "n": 429,
+  "name": "Sassen Kerstmenu",
+  "cat": "Eten",
+  "like": "een kerstmenuplanner",
+  "file": "templates/429-sassen-kerstmenu.html",
+  "dark": true
+ },
+ {
+  "n": 430,
+  "name": "Thorbecke Zalen",
+  "cat": "Werk",
+  "like": "een vergaderruimte-display",
+  "file": "templates/430-thorbecke-zalen.html",
+  "dark": false
  }
 ]

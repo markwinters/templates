@@ -1,6 +1,6 @@
 # templates
 
-420 websitetemplates in één huisstijl.
+430 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -430,3 +430,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 418 | [Peperbus Ski](templates/418-peperbus-ski.html) | Reizen | een wintersport-app |
 | 419 | [Thorbecke Stages](templates/419-thorbecke-stages.html) | Werk | een stagebank |
 | 420 | [Peperbus Energie](templates/420-peperbus-energie.html) | Financiën | een energievergelijker |
+| 421 | [Sassen Vermist](templates/421-sassen-vermist.html) | Overig | een app voor vermiste huisdieren |
+| 422 | [Blauwvinger Sneakers](templates/422-blauwvinger-sneakers.html) | Shop | een sneaker-release-site |
+| 423 | [Peperbus Cadeauhulp](templates/423-peperbus-cadeauhulp.html) | AI | een AI-cadeau-adviseur |
+| 424 | [IJssel Camper](templates/424-ijssel-camper.html) | Reizen | een camperverhuur |
+| 425 | [IJssel Jaaroverzicht](templates/425-ijssel-jaaroverzicht.html) | Media | een persoonlijk jaaroverzicht |
+| 426 | [Thorbecke Datumprikker](templates/426-thorbecke-datumprikker.html) | Productiviteit | een datumprikker |
+| 427 | [Hanze Boekenclub](templates/427-hanze-boekenclub.html) | Sociaal | een boekenclub-app |
+| 428 | [Diezer Contrast](templates/428-diezer-contrast.html) | Ontwikkelaars | een kleurcontrast-checker |
+| 429 | [Sassen Kerstmenu](templates/429-sassen-kerstmenu.html) | Eten | een kerstmenuplanner |
+| 430 | [Thorbecke Zalen](templates/430-thorbecke-zalen.html) | Werk | een vergaderruimte-display |

@@ -1,6 +1,6 @@
 # templates
 
-430 websitetemplates in één huisstijl.
+440 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -440,3 +440,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 428 | [Diezer Contrast](templates/428-diezer-contrast.html) | Ontwikkelaars | een kleurcontrast-checker |
 | 429 | [Sassen Kerstmenu](templates/429-sassen-kerstmenu.html) | Eten | een kerstmenuplanner |
 | 430 | [Thorbecke Zalen](templates/430-thorbecke-zalen.html) | Werk | een vergaderruimte-display |
+| 431 | [Sassen Stopmotion](templates/431-sassen-stopmotion.html) | Video | een stop-motion-app |
+| 432 | [Peperbus Rijmwoorden](templates/432-peperbus-rijmwoorden.html) | Zoeken | een rijmwoordenboek |
+| 433 | [Blauwvinger Verzoekjes](templates/433-blauwvinger-verzoekjes.html) | Muziek | een verzoekjes-app voor feesten |
+| 434 | [Thorbecke Verkeersexamen](templates/434-thorbecke-verkeersexamen.html) | Leren | een oefenapp voor het verkeersexamen |
+| 435 | [Hanze SQL](templates/435-hanze-sql.html) | Ontwikkelaars | een SQL-speeltuin |
+| 436 | [Diezer Oliebollen](templates/436-diezer-oliebollen.html) | Eten | een oliebollenkraam |
+| 437 | [IJssel Vragenbus](templates/437-ijssel-vragenbus.html) | Communicatie | een anonieme vragenbus |
+| 438 | [Sassen Fooienpot](templates/438-sassen-fooienpot.html) | Financiën | een fooienverdeler |
+| 439 | [Hanze Boulderhal](templates/439-hanze-boulderhal.html) | Vrije tijd | een boulderhal-app |
+| 440 | [Blauwvinger BHV](templates/440-blauwvinger-bhv.html) | Werk | een BHV-app |

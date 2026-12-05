@@ -3518,5 +3518,85 @@
   "like": "een BHV-app",
   "file": "templates/440-blauwvinger-bhv.html",
   "dark": false
+ },
+ {
+  "n": 441,
+  "name": "Sassen Statiegeld",
+  "cat": "Overig",
+  "like": "een statiegeld-app",
+  "file": "templates/441-sassen-statiegeld.html",
+  "dark": true
+ },
+ {
+  "n": 442,
+  "name": "Peperbus Cadeaukaart",
+  "cat": "Shop",
+  "like": "een cadeaukaartwinkel",
+  "file": "templates/442-peperbus-cadeaukaart.html",
+  "dark": false
+ },
+ {
+  "n": 443,
+  "name": "Hanze Fotoherstel",
+  "cat": "AI",
+  "like": "een AI-fotohersteller",
+  "file": "templates/443-hanze-fotoherstel.html",
+  "dark": true
+ },
+ {
+  "n": 444,
+  "name": "IJssel Veerpont",
+  "cat": "Reizen",
+  "like": "een veerpont-app",
+  "file": "templates/444-ijssel-veerpont.html",
+  "dark": false
+ },
+ {
+  "n": 445,
+  "name": "Diezer Memes",
+  "cat": "Media",
+  "like": "een meme-maker",
+  "file": "templates/445-diezer-memes.html",
+  "dark": true
+ },
+ {
+  "n": 446,
+  "name": "Thorbecke Gezinsplanner",
+  "cat": "Productiviteit",
+  "like": "een gezinsplanner",
+  "file": "templates/446-thorbecke-gezinsplanner.html",
+  "dark": false
+ },
+ {
+  "n": 447,
+  "name": "Hanze Reünie",
+  "cat": "Sociaal",
+  "like": "een reüniesite",
+  "file": "templates/447-hanze-reunie.html",
+  "dark": true
+ },
+ {
+  "n": 448,
+  "name": "Blauwvinger JSON",
+  "cat": "Ontwikkelaars",
+  "like": "een JSON-formatter",
+  "file": "templates/448-blauwvinger-json.html",
+  "dark": false
+ },
+ {
+  "n": 449,
+  "name": "Sassen Bakwedstrijd",
+  "cat": "Eten",
+  "like": "een bakwedstrijd",
+  "file": "templates/449-sassen-bakwedstrijd.html",
+  "dark": true
+ },
+ {
+  "n": 450,
+  "name": "Blauwvinger Werkkleding",
+  "cat": "Werk",
+  "like": "een werkkledingportaal",
+  "file": "templates/450-blauwvinger-werkkleding.html",
+  "dark": false
  }
 ]

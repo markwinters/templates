@@ -1,6 +1,6 @@
 # templates
 
-440 websitetemplates in één huisstijl.
+450 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -450,3 +450,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 438 | [Sassen Fooienpot](templates/438-sassen-fooienpot.html) | Financiën | een fooienverdeler |
 | 439 | [Hanze Boulderhal](templates/439-hanze-boulderhal.html) | Vrije tijd | een boulderhal-app |
 | 440 | [Blauwvinger BHV](templates/440-blauwvinger-bhv.html) | Werk | een BHV-app |
+| 441 | [Sassen Statiegeld](templates/441-sassen-statiegeld.html) | Overig | een statiegeld-app |
+| 442 | [Peperbus Cadeaukaart](templates/442-peperbus-cadeaukaart.html) | Shop | een cadeaukaartwinkel |
+| 443 | [Hanze Fotoherstel](templates/443-hanze-fotoherstel.html) | AI | een AI-fotohersteller |
+| 444 | [IJssel Veerpont](templates/444-ijssel-veerpont.html) | Reizen | een veerpont-app |
+| 445 | [Diezer Memes](templates/445-diezer-memes.html) | Media | een meme-maker |
+| 446 | [Thorbecke Gezinsplanner](templates/446-thorbecke-gezinsplanner.html) | Productiviteit | een gezinsplanner |
+| 447 | [Hanze Reünie](templates/447-hanze-reunie.html) | Sociaal | een reüniesite |
+| 448 | [Blauwvinger JSON](templates/448-blauwvinger-json.html) | Ontwikkelaars | een JSON-formatter |
+| 449 | [Sassen Bakwedstrijd](templates/449-sassen-bakwedstrijd.html) | Eten | een bakwedstrijd |
+| 450 | [Blauwvinger Werkkleding](templates/450-blauwvinger-werkkleding.html) | Werk | een werkkledingportaal |

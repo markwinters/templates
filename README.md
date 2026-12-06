@@ -1,6 +1,6 @@
 # templates
 
-450 websitetemplates in één huisstijl.
+460 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -460,3 +460,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 448 | [Blauwvinger JSON](templates/448-blauwvinger-json.html) | Ontwikkelaars | een JSON-formatter |
 | 449 | [Sassen Bakwedstrijd](templates/449-sassen-bakwedstrijd.html) | Eten | een bakwedstrijd |
 | 450 | [Blauwvinger Werkkleding](templates/450-blauwvinger-werkkleding.html) | Werk | een werkkledingportaal |
+| 451 | [Peperbus Filmavond](templates/451-peperbus-filmavond.html) | Video | een app om samen een film te kiezen |
+| 452 | [IJssel Toiletten](templates/452-ijssel-toiletten.html) | Zoeken | een toiletzoeker |
+| 453 | [Peperbus Beiaard](templates/453-peperbus-beiaard.html) | Muziek | een beiaard-app |
+| 454 | [Thorbecke Gebaren](templates/454-thorbecke-gebaren.html) | Leren | een gebarentaal-woordenboek |
+| 455 | [Hanze Roadmap](templates/455-hanze-roadmap.html) | Ontwikkelaars | een publieke roadmap |
+| 456 | [IJssel Familiekookboek](templates/456-ijssel-familiekookboek.html) | Eten | een familiekookboek |
+| 457 | [Diezer Vriendenboekje](templates/457-diezer-vriendenboekje.html) | Sociaal | een digitaal vriendenboekje |
+| 458 | [Hanze Penningmeester](templates/458-hanze-penningmeester.html) | Financiën | een kasboek voor verenigingen |
+| 459 | [IJssel IJsbaan](templates/459-ijssel-ijsbaan.html) | Vrije tijd | een ijsbaan-reservering |
+| 460 | [Thorbecke Doorgroeien](templates/460-thorbecke-doorgroeien.html) | Werk | een interne vacaturebank |

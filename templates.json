@@ -3678,5 +3678,85 @@
   "like": "een interne vacaturebank",
   "file": "templates/460-thorbecke-doorgroeien.html",
   "dark": false
+ },
+ {
+  "n": 461,
+  "name": "Sassen Pakketkluis",
+  "cat": "Overig",
+  "like": "een pakketkluis-app",
+  "file": "templates/461-sassen-pakketkluis.html",
+  "dark": true
+ },
+ {
+  "n": 462,
+  "name": "Diezer Kaas",
+  "cat": "Shop",
+  "like": "een kaasspeciaalzaak",
+  "file": "templates/462-diezer-kaas.html",
+  "dark": false
+ },
+ {
+  "n": 463,
+  "name": "Thorbecke Oefengesprek",
+  "cat": "AI",
+  "like": "een AI-sollicitatiecoach",
+  "file": "templates/463-thorbecke-oefengesprek.html",
+  "dark": true
+ },
+ {
+  "n": 464,
+  "name": "IJssel Bagage",
+  "cat": "Reizen",
+  "like": "een bagagetracker",
+  "file": "templates/464-ijssel-bagage.html",
+  "dark": false
+ },
+ {
+  "n": 465,
+  "name": "Peperbus Fotolijst",
+  "cat": "Media",
+  "like": "een digitale fotolijst",
+  "file": "templates/465-peperbus-fotolijst.html",
+  "dark": true
+ },
+ {
+  "n": 466,
+  "name": "Hanze Dagplanner",
+  "cat": "Productiviteit",
+  "like": "een timeblocking-planner",
+  "file": "templates/466-hanze-dagplanner.html",
+  "dark": false
+ },
+ {
+  "n": 467,
+  "name": "IJssel Kerstkaarten",
+  "cat": "Sociaal",
+  "like": "een kerstkaarten-adresboek",
+  "file": "templates/467-ijssel-kerstkaarten.html",
+  "dark": true
+ },
+ {
+  "n": 468,
+  "name": "Blauwvinger Palet",
+  "cat": "Ontwikkelaars",
+  "like": "een kleurenpaletgenerator",
+  "file": "templates/468-blauwvinger-palet.html",
+  "dark": false
+ },
+ {
+  "n": 469,
+  "name": "Sassen Sushi",
+  "cat": "Eten",
+  "like": "een sushi-bestelapp",
+  "file": "templates/469-sassen-sushi.html",
+  "dark": true
+ },
+ {
+  "n": 470,
+  "name": "Thorbecke Complimenten",
+  "cat": "Werk",
+  "like": "een complimentenmuur",
+  "file": "templates/470-thorbecke-complimenten.html",
+  "dark": false
  }
 ]

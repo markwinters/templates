@@ -1,6 +1,6 @@
 # templates
 
-460 websitetemplates in één huisstijl.
+470 websitetemplates in één huisstijl.
 
 - `templates/` bevat elk template als los HTML-bestand (`<nummer>-<naam>.html`) met alle CSS erin. Open een bestand direct in de browser. De verhouding is 16:10.
 - `index.html` is de galerij: een raster met voorbeelden, filters per categorie, zoeken en een groot voorbeeld met de knoppen *Openen* en *Kopieer HTML*. De pagina staat op https://markwinters.github.io/templates/.
@@ -470,3 +470,13 @@ De foto's komen van [Unsplash](https://unsplash.com) en worden geladen vanaf `im
 | 458 | [Hanze Penningmeester](templates/458-hanze-penningmeester.html) | Financiën | een kasboek voor verenigingen |
 | 459 | [IJssel IJsbaan](templates/459-ijssel-ijsbaan.html) | Vrije tijd | een ijsbaan-reservering |
 | 460 | [Thorbecke Doorgroeien](templates/460-thorbecke-doorgroeien.html) | Werk | een interne vacaturebank |
+| 461 | [Sassen Pakketkluis](templates/461-sassen-pakketkluis.html) | Overig | een pakketkluis-app |
+| 462 | [Diezer Kaas](templates/462-diezer-kaas.html) | Shop | een kaasspeciaalzaak |
+| 463 | [Thorbecke Oefengesprek](templates/463-thorbecke-oefengesprek.html) | AI | een AI-sollicitatiecoach |
+| 464 | [IJssel Bagage](templates/464-ijssel-bagage.html) | Reizen | een bagagetracker |
+| 465 | [Peperbus Fotolijst](templates/465-peperbus-fotolijst.html) | Media | een digitale fotolijst |
+| 466 | [Hanze Dagplanner](templates/466-hanze-dagplanner.html) | Productiviteit | een timeblocking-planner |
+| 467 | [IJssel Kerstkaarten](templates/467-ijssel-kerstkaarten.html) | Sociaal | een kerstkaarten-adresboek |
+| 468 | [Blauwvinger Palet](templates/468-blauwvinger-palet.html) | Ontwikkelaars | een kleurenpaletgenerator |
+| 469 | [Sassen Sushi](templates/469-sassen-sushi.html) | Eten | een sushi-bestelapp |
+| 470 | [Thorbecke Complimenten](templates/470-thorbecke-complimenten.html) | Werk | een complimentenmuur |
